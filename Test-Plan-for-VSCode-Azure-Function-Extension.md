@@ -4,7 +4,7 @@
 * Maven 3.0+ https://maven.apache.org/download.cgi
 * Newest .Net Core SDK https://www.microsoft.com/net/download/windows
 * Node 8.0+ https://nodejs.org
-* Azure Functions Core Tool https://www.npmjs.com/package/azure-functions-core-tools
+* Azure Functions Core Tool `npm i -g azure-functions-core-tools --unsafe-perm true`
 * VS Code extensions
     - Azure Account - ms-vscode.azure-account
     - Debugger for Java - vscjava.vscode-java-debug
