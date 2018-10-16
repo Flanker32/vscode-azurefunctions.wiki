@@ -25,8 +25,25 @@ https://vscjavaci.cloudapp.net/job/vscode-azurefunctions.vsix/
 ![](https://github.com/Flanker32/vscode-azurefunctions/blob/testplan/docs/resources/AddJavaFunction.gif)
 #### Steps
 1. Click Add Function shortcut
+    * Including HTTP Trigger,Blob Trigger,Queue Trigger,Timer Trigger,Event Grid Trigger,Event Hub Trigger,Cosmos DB Trigger,Service Bus Queue Trigger,Service Bus Topic Trigger 
 1. Select project folder
 1. Select function type
 1. Fill the parameters for this function type
 
 
+
+### Debug Java Function Locally
+![](https://github.com/Flanker32/vscode-azurefunctions/blob/testplan/docs/resources/Debug%20Java%20Function%20locally.gif)
+#### Steps
+1. Set a break point
+1. Hit F5
+1. When debug is attached, try to trigger the function
+    1. For example, to trigger a http trigger, use curl to send a request to the function endpoint
+
+### Deploy Java Function Project
+![](https://github.com/Flanker32/vscode-azurefunctions/blob/testplan/docs/resources/Deploy%20Java%20Function%20Project.gif)
+#### Steps
+1. Click deploy Function shortcut
+1. Select project folder
+1. Select several settings according to the prompt hint
+1. After deploy completed, try to trigger the function
